@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hikaru | Roblox UI Designer & 3D Modeler</title>
+<meta name="description" content="Explore Hikaru’s Roblox interfaces and 3D models, see commission rates and get in touch.">
+<link rel="stylesheet" href="style.css">
+<script defer src="main.js"></script>
+</head>
+<body>
+<header>
+<a class="brand" aria-current="page" href="index.html" aria-label="Hikaru home"><svg viewBox="0 0 50 42" aria-hidden="true"><path fill="currentColor" d="M12 3H24L19 17L50 7L17 27L12 40H0ZM36 1H48L45 9L31 13ZM28 24L43 15L35 40H23Z"/></svg>HIKARU</a>
+<nav><a aria-current="page" href="index.html">Home</a><a href="ui.html">UI Design</a><a href="models.html">3D Models</a></nav>
+<a class="contact" href="contact.html">Contact</a>
+</header>
+<main>
+<section id="home">
+<canvas id="planet" width="1200" height="820" role="img" aria-label="A ringed red planet with an orbiting moon"></canvas>
+<script defer src="planet.js"></script>
+<div id="motion" aria-hidden="true"></div>
+<div class="copy">
+<div class="handle">@MattsunUIX</div>
+<h1 aria-label="Hikaru">
+<svg viewBox="0 0 46 9" fill="currentColor" aria-hidden="true">
+<path d="M0 0h2v3h3V0h2v9H5V5H2v4H0Z"/>
+<path d="M8 0h6v2h-2v5h2v2H8V7h2V2H8Z"/>
+<path d="M15 0h2v3h1V2h1V1h1V0h2v2h-1v1h-1v1h-1v1h1v1h1v1h1v2h-2V8h-1V7h-1V6h-1v3h-2Z"/>
+<path fill-rule="evenodd" d="M23 9V2h1V1h1V0h3v1h1v1h1v7h-2V6h-3v3ZM25 4h3V2h-3Z"/>
+<path fill-rule="evenodd" d="M31 0h6v1h1v4h-1v1h-1v1h1v1h1v1h-3V7h-1V6h-1v3h-2ZM33 2v2h3V2Z"/>
+<path d="M39 0h2v7h3V0h2v8h-1v1h-5V8h-1Z"/>
+</svg></h1>
+<p>UI Designer <span>&amp;</span> 3D Modeler</p>
+<div class="actions"><a class="primary" href="#ui"><i></i>View Work</a><a href="contact.html">Get in Touch</a></div>
+</div>
+<a class="scroll" href="#ui"><b></b>Scroll to explore</a>
+<button id="pause" aria-label="Pause animation" title="Pause animation">Ⅱ</button>
+</section>
+<section id="ui" class="work">
+<div class="heading"><h2><a href="ui.html">UI Design</a></h2></div>
+<div class="grid rail" aria-label="UI Design"></div>
+</section><section id="models" class="work">
+<div class="heading"><h2><a href="models.html">3D Models</a></h2></div>
+<div class="grid rail" aria-label="3D Models"></div>
+</section>
+</main>
+<dialog aria-label="Project viewer"><button class="close" aria-label="Close">×</button><img alt=""><div class="controls"><button>Previous</button><span aria-live="polite"></span><button>Next</button></div></dialog>
+</body></html>
