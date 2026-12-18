@@ -201,3 +201,21 @@ dialog img{height:auto;max-height:68svh;width:94vw}
  dialog img{max-height:62svh;height:auto}
  .close{top:4px;right:4px}
 }
+.service h1{width:auto;font:bold italic clamp(2.4rem,7vw,6rem)/1 Arial;letter-spacing:-.06em;margin:0}
+.service h2{margin-top:44px;font-size:clamp(1.8rem,4vw,3.4rem)}
+.demos a{display:block}
+.demos a:hover,.demos a:focus-visible{color:#ff6474}
+.demos a strong,.demos a small{display:block;margin-top:7px}
+.demos a small{color:#ccc}
+.demo-cover{display:grid;place-items:center;aspect-ratio:16/9;border-radius:10px;overflow:hidden;margin-bottom:14px;font-size:clamp(1.6rem,5vw,5rem);letter-spacing:.06em;font-weight:bold}
+.orbit-cover{background:radial-gradient(ellipse at 66% 50%,#291846 16%,#a574ff 17%,#572d9a 31%,#171129 53%);color:#f6edff}
+.field-cover{background:linear-gradient(155deg,#dce5b8 54%,#8fa972 54%,#8fa972 65%,#567b58 65%);color:#143729;font-family:Georgia,serif}
+@media(min-width:1001px){nav{gap:clamp(14px,1.8vw,32px)}}
+@media(max-width:1000px){
+ :root{scroll-padding-top:94px}
+ header{height:94px;padding-bottom:40px}
+ nav{position:absolute;left:50%;bottom:0;transform:translateX(-50%);justify-content:space-evenly;gap:0;width:100%}
+ nav a{display:flex;align-items:center;justify-content:center;text-align:center;min-height:44px;padding:0 4px;font-size:clamp(.73rem,1.8vw,.94rem)}
+ nav a:after{bottom:3px}
+}
+@media(max-width:760px){.demos{display:grid;grid-template-columns:1fr;gap:26px}}
